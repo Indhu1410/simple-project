@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Adopt a Pet</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f9f4;
+        }
+
+        /* Header */
+        header {
+            background-color: #2e8b57;
+            padding: 15px 0;
+            text-align: center;
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Form Section */
+        .form-container {
+            max-width: 500px;
+            background-color: white;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .form-container h2 {
+            text-align: center;
+            color: #2e8b57;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: none;
+            height: 80px;
+        }
+
+        .btn {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            background-color: #ff9800;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #e68900;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2e8b57;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🐾 Happy Tails Pet Adoption</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="pets.html">Available Pets</a>
+            <a href="adopt.html">Adopt</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Adoption Form -->
+    <div class="form-container">
+        <h2>Pet Adoption Form</h2>
+
+        <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone number" required>
+
+            <label>Select Pet</label>
+            <select required>
+                <option value="">-- Choose a Pet --</option>
+                <option>Buddy (Labrador)</option>
+                <option>Luna (Persian Cat)</option>
+                <option>Rocky (Indie Dog)</option>
+                <option>Snowy (Rabbit)</option>
+            </select>
+
+            <label>Address</label>
+            <textarea placeholder="Enter your address" required></textarea>
+
+            <label>Why do you want to adopt?</label>
+            <textarea placeholder="Write your reason" required></textarea>
+
+            <button type="submit" class="btn">Submit Application</button>
+        </form>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Happy Tails Pet Adoption | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
